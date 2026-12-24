@@ -1,0 +1,28 @@
+{
+  "scheduled_for": "2026-12-02T09:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "reconciled_on": "2026-12-24",
+  "apple": {
+    "status": "published",
+    "title": "기말 복습노트: 목차를 질문으로 바꾸기 — 사업 아이디어 과제로 연습하는 법",
+    "url": "https://hadesyi.cafe24.com/14310/",
+    "published_at": "2026-12-02T09:07:01+09:00",
+    "category": "레포트",
+    "partner_url": "https://www.allreport.co.kr/search/detail.asp?sid=leesk55&pk=28694984",
+    "pk": "28694984",
+    "html_path": "posts/2026-12-scheduled/2026-12-02_0900_apple.html",
+    "source": "public_rendered_content",
+    "checks": {
+      "public_body": true,
+      "affiliate_disclosure": true,
+      "partner_link": true,
+      "target": "_blank",
+      "rel": "sponsored noopener"
+    }
+  },
+  "kakao": {
+    "status": "unverified",
+    "note": "오전 발행 여부를 확인할 수 있는 기록이 없고, 12월 24일 공개 사이트 접속 시 트래픽 초과 안내가 표시됨."
+  },
+  "backfilled": false
+}

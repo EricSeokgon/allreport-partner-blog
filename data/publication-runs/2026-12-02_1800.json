@@ -1,0 +1,28 @@
+{
+  "scheduled_for": "2026-12-02T18:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "reconciled_on": "2026-12-24",
+  "apple": {
+    "status": "published",
+    "title": "실험 결과보고서: 측정값과 해석 나눠 쓰기",
+    "url": "https://hadesyi.cafe24.com/14312/",
+    "published_at": "2026-12-02T18:07:52+09:00",
+    "category": "실험과제",
+    "partner_url": "https://www.allreport.co.kr/search/detail.asp?sid=leesk55&pk=25062674",
+    "pk": "25062674",
+    "html_path": "posts/2026-12-scheduled/2026-12-02_1800_apple.html",
+    "source": "public_rendered_content",
+    "checks": {
+      "public_body": true,
+      "affiliate_disclosure": true,
+      "partner_link": true,
+      "target": "_blank",
+      "rel": "sponsored noopener"
+    }
+  },
+  "kakao": {
+    "status": "not_published",
+    "note": "12월 2일 18시 실행 결과에 따르면 로그인 만료 및 보안 로그인 오류로 미발행."
+  },
+  "backfilled": false
+}
