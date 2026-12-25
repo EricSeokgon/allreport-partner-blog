@@ -1,0 +1,50 @@
+{
+  "scheduled_for": "2026-12-25T14:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README, 12월 2일 애플 HTML 2건, 12월 25일 0900 실행 기록, 최근 커밋 및 이번 회차 경로 대조. 기존 1400 기록 및 HTML 없음.",
+  "candidate_source": "PR #1, 2026-12-13. 파트너 화면이 홈으로 이동해 새 수익순 목록은 확인하지 못함.",
+  "apple": {
+    "date": "2026-12-25",
+    "slot": "1400",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "24020321",
+    "candidate_topic": "손해평가사 1차 복습",
+    "reason": "공개 홈 첫 글 /14312/. 워드프레스 관리자 로그인 필요로 예약 글과 중복 여부를 확인하지 못함.",
+    "verification": {
+      "public_list_checked": true,
+      "admin_list_checked": false,
+      "detail_verified": false,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "material_check": "공개 상세에서 제목과 보험편 설명, 판매 표시는 있었으나 목차 확인 불가. 제휴 링크가 올레포트 홈으로 이동."
+    },
+    "alternative": {
+      "candidate_pk": "26937205",
+      "reason": "상법 보험편 복습 대안으로 검토했으나 상세 검증 불가. 제휴 링크도 홈으로 이동."
+    }
+  },
+  "kakao": {
+    "date": "2026-12-25",
+    "slot": "1400",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "20073003",
+    "candidate_topic": "지역아동센터 실습 중간평가와 종결평가 비교",
+    "reason": "호스팅 보안 정책으로 공개 홈 및 free 글쓰기 화면 IP 차단. 로그인 및 중복 여부 미확인.",
+    "verification": {
+      "public_list_checked": false,
+      "admin_list_checked": false,
+      "detail_verified": false,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "material_check": "검색에 수집된 공개 상세에서 두 평가서 목차와 본문 일부, 판매 표시 확인. 제휴 링크는 홈으로 이동하여 현재 판매 상태 확인 불가."
+    }
+  }
+}
