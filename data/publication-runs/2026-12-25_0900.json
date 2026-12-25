@@ -1,0 +1,41 @@
+{
+  "scheduled_for": "2026-12-25T09:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README, Dec 2 recovery commit, current slot files and candidate searches checked. No current slot record found.",
+  "candidate_source": "PR #1, 2026-12-13",
+  "material_check": "두 제휴 상세 링크 및 자료명 검색이 홈으로 이동해 목차, 공개 미리보기, 판매 여부 검증 불가. 파트너 수익순 화면 미확인.",
+  "apple": {
+    "date": "2026-12-25",
+    "slot": "0900",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "24010519",
+    "candidate_topic": "건설 직무 면접의 경험 정리",
+    "reason": "공개 홈 최상단은 /14312/. 관리자 로그인 필요로 예약 및 중복 대조 불가.",
+    "verification": {
+      "admin_list_checked": false,
+      "detail_verified": false,
+      "public_post_verified": false
+    }
+  },
+  "kakao": {
+    "date": "2026-12-25",
+    "slot": "0900",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "60000641",
+    "candidate_topic": "보육교사 공적조서 활동 근거 정리",
+    "reason": "호스팅 보안 정책상 IP 차단으로 공개 홈 및 notice 글쓰기 접근 불가. 로그인 상태와 중복 여부 미확인.",
+    "verification": {
+      "admin_list_checked": false,
+      "detail_verified": false,
+      "public_post_verified": false
+    }
+  }
+}
