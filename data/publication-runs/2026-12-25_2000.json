@@ -1,0 +1,85 @@
+{
+  "scheduled_for": "2026-12-25T20:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README, 최근 커밋, 12월 2일 애플 글 2건과 12월 25일 0900·1400 기록 대조. 이전 두 회차 모두 미제출. 기존 2000 기록과 원고 없음.",
+  "candidate_source": "PR #1 data/올레포트_수익랭킹_2026-12.md (2026-12-13). 파트너 대시보드가 홈으로 이동하여 최신 순위 미확인.",
+  "apple": {
+    "date": "2026-12-25",
+    "slot": "2000",
+    "kind": "optional",
+    "status": "skipped_optional",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "26805440",
+    "candidate_topic": "대학원 수학계획서의 연구 질문 작성",
+    "reason": "공개 글 2편 확인. 관리자 로그인 필요로 예약 글 대조 및 일일 상한 확인 불가. 학업계획서 관련 글이 당일 이미 있어 추가 수요와 차별성이 불확실하고 후보와 대안 모두 제휴 링크가 홈으로 이동.",
+    "verification": {
+      "public_list_checked": true,
+      "admin_list_checked": false,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "material_check": "공개 상세에서 판매 표시, 관심 분야와 연구 동기 미리보기 확인. 별도 목차 미확인. 과거 /14272/, /14305/ 및 당일 /14315/ 관련 주제 확인."
+    },
+    "alternative": {
+      "candidate_pk": "40197760",
+      "reason": "연구 관심 분야와 연구 계획을 구별하는 목차, 공개 미리보기 및 판매 표시 확인. 제휴 링크로 상세페이지에 도달하지 못함."
+    },
+    "observed_public_posts": [
+      {
+        "title": "기업·직무별 면접 질문 모음 — 제조·공기업·IT 신입 면접 준비 자료 정리",
+        "url": "https://hadesyi.cafe24.com/14314/",
+        "published_at": "2026-12-25T19:24:16+09:00",
+        "pks": [
+          "30030875",
+          "40730236",
+          "23122114",
+          "40351274",
+          "30030751",
+          "30030788",
+          "30030787",
+          "30030784",
+          "24010517",
+          "30030544",
+          "40187487"
+        ],
+        "attributed_to_run": false,
+        "verification": "개별 공개 URL의 제목, 본문, 제휴 안내, 자료 링크와 날짜 확인. 기존 공개 글로 중복 방지 대상."
+      },
+      {
+        "title": "편입 학업계획서 예시 4종과 1월 면접 대비 — 문항형 양식 쓰는 순서 (2027학년도)",
+        "url": "https://hadesyi.cafe24.com/14315/",
+        "published_at": "2026-12-25T19:24:17+09:00",
+        "pks": [
+          "40760871",
+          "24014619",
+          "26956107",
+          "27062000"
+        ],
+        "attributed_to_run": false,
+        "verification": "개별 공개 URL의 제목, 본문, 제휴 안내, 자료 링크와 날짜 확인. 기존 공개 글로 중복 방지 대상."
+      }
+    ]
+  },
+  "kakao": {
+    "date": "2026-12-25",
+    "slot": "2000",
+    "kind": "optional",
+    "status": "skipped_optional",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "60000046",
+    "candidate_topic": "주간보호센터 운영규정 목차 비교",
+    "reason": "호스팅 보안 정책으로 공개 홈과 free 글쓰기 화면 IP 차단. 로그인·중복·당일 글 수 미확인. 제휴 링크는 올레포트 홈으로 이동.",
+    "verification": {
+      "public_list_checked": false,
+      "admin_list_checked": false,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "material_check": "공개 상세에서 조직·인사·이용계약 등 목차, 총칙 미리보기, 판매 표시 확인. 판매자의 기관 평가 실적 주장은 검증하지 못해 채택하지 않음."
+    }
+  }
+}
