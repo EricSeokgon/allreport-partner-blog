@@ -1,0 +1,47 @@
+{
+  "scheduled_for": "2026-12-26T14:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README, 12월 25일 세 회차 및 26일 0900 기록, 12월 2일 애플 HTML 두 편과 25일 양 사이트 원고 네 편 대조. 이번 회차 JSON 및 HTML 없음.",
+  "candidate_source": "12월 25일 주간 수익순 목록. 제휴 링크 도착지는 확인하지 못함.",
+  "access_check": "브라우저 자동 승인 검토가 접속 시도와 상태 재확인 모두 시간 초과. 로그인 여부와 현장 예약 글 미확인. 사이트 자체의 차단으로 단정하지 않음.",
+  "apple": {
+    "date": "2026-12-26",
+    "slot": "1400",
+    "kind": "base",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "24078673",
+    "candidate_topic": "경영학원론 복습 때 기업의 내부환경과 외부환경을 어떻게 구분할까?",
+    "reason": "전용 연결이 없고 브라우저에서 관리자 화면 확인 불가. 공개 검색에서도 최근 글 목록을 읽지 못함.",
+    "verification": {
+      "public_list_checked": false,
+      "admin_list_checked": false,
+      "public_post_verified": false,
+      "partner_link_reached_detail": null,
+      "material_check": "2026년 경영학원론 핵심요약서. 공개 상세의 내부·외부 환경분석 목차, 학습법 일부 및 판매 표시 확인. 검색 수집본이 4개월 전이어서 현재 판매 여부 미확인. 기존 기사 실기 자료는 제외."
+    }
+  },
+  "kakao": {
+    "date": "2026-12-26",
+    "slot": "1400",
+    "kind": "base",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "11028584",
+    "candidate_topic": "노인요양센터 실습지도 기록서와 실습일지에 같은 활동을 어떻게 나눠 쓸까?",
+    "reason": "공개 검색에서 레포트 게시판 상단의 12월 25일 실습 서류 모음 확인. 관리자 목록과 글쓰기 접근 여부 미확인.",
+    "verification": {
+      "public_list_checked": true,
+      "admin_list_checked": false,
+      "public_post_verified": false,
+      "partner_link_reached_detail": null,
+      "material_check": "사회복지현장실습일지 (노인전문요양센터). 공개 상세에서 실습지도 기록서와 일지 목차, 날짜별 지도 내용 미리보기와 판매 표시 확인. 기존 free 4397 수록 자료 제외. 판매자의 점수 주장은 사용하지 않음."
+    }
+  }
+}
