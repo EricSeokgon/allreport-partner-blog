@@ -1,0 +1,52 @@
+{
+  "scheduled_for": "2026-12-26T20:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README 및 12월 25~26일 앞선 5회 기록, 12월 2일 애플 글 2건과 25일 두 블로그 원고 4건 대조. 이번 회차에 해당하는 기존 기록과 원고 없음. 오전·오후 미제출분 보충 없음.",
+  "candidate_source": "12월 25일 올레포트 주간 수익순 기록 및 공개 상세 검색. 파트너 화면이 브라우저에서 홈으로 이동해 새 목록 미확인.",
+  "apple": {
+    "date": "2026-12-26",
+    "slot": "2000",
+    "kind": "optional",
+    "status": "skipped_optional",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "25994358",
+    "candidate_topic": "노인요양원 사업계획서, 사업의 필요성과 위치 선정 배경에 무엇을 다르게 쓸까?",
+    "reason": "공개 홈 재접속 후 12월 25일 /14315/와 /14314/가 상단에 표시됨. 전용 연결이 없으며 관리자 로그인 필요로 예약 목록 확인 및 게시 불가.",
+    "verification": {
+      "public_list_checked": true,
+      "admin_list_checked": false,
+      "public_post_verified": false,
+      "material_check": "노인요양원 사업계획서 제목, 사업의 필요성 및 위치 선정 배경을 나눈 목차, 공개 본문 일부와 판매 표시 확인. 이 브라우저에서는 제휴 링크가 홈으로 이동."
+    },
+    "candidate_detail_verified": true,
+    "partner_link_reached_detail": false
+  },
+  "kakao": {
+    "date": "2026-12-26",
+    "slot": "2000",
+    "kind": "optional",
+    "status": "skipped_optional",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "24168334",
+    "candidate_topic": "겨울방학 독서 기록에서 줄거리와 개인 의견 구분하기",
+    "reason": "그대로 제출을 유도하는 자료 제외. 대안 중 목차와 미리보기, 근거 및 주제 차별성 조건을 모두 충족한 자료 미확보. 브라우저에서는 공개 홈과 free 글쓰기 모두 호스팅 IP 차단(403)으로 로그인 상태 미확인.",
+    "verification": {
+      "public_list_checked": true,
+      "admin_list_checked": false,
+      "public_post_verified": false,
+      "material_check": "공개 검색의 레포트 게시판 상단은 12월 25일 실습 서류 모음. 독후감 24168334는 자료 설명에서 그대로 제출 권유. 한국어 교안 28476944는 미리보기 수치의 근거를 검증하지 못함. 기업분석 28552562는 통계 출처 불명확 및 경영학 주제 중복 우려."
+    },
+    "public_list_source": "공개 검색 수집본",
+    "rejected_pks": [
+      "24168334",
+      "28476944",
+      "28552562"
+    ]
+  }
+}
