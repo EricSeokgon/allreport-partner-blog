@@ -1,0 +1,48 @@
+{
+  "scheduled_for": "2026-12-26T09:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README, 12월 25일 세 회차 기록 및 최근 게시 원고 대조. 애플 /14310/, /14312/, /14314/, /14315/, 카카오 notice 1074 및 free 4397은 기존 발행분. 이번 회차 기존 JSON, HTML 없음.",
+  "candidate_source": "12월 25일 주간 수익순 기록과 공개 검색을 참고. 파트너 화면과 두 제휴 링크는 이번 브라우저에서 홈으로 이동. 일반 상세페이지에서 자료별 검증.",
+  "apple": {
+    "date": "2026-12-26",
+    "slot": "0900",
+    "kind": "base",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "26582253",
+    "candidate_topic": "생활지원사 자기소개서에서 지원동기와 강점을 어떻게 나눠 쓸까?",
+    "reason": "공개 홈 상단 /14315/와 /14314/ 확인. 워드프레스 전용 연결 없음. 관리자 로그인 필요로 예약 글 대조 및 발행 불가.",
+    "verification": {
+      "public_list_checked": true,
+      "admin_list_checked": false,
+      "detail_verified": true,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "material_check": "24131761 상세 확인 불가로 변경. 26582253 생활지원사 자기소개서 (1) 제목, 동기·강점·지원 사례·목표 목차, 동기 미리보기와 판매 표시 확인."
+    }
+  },
+  "kakao": {
+    "date": "2026-12-26",
+    "slot": "0900",
+    "kind": "base",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "23111161",
+    "candidate_topic": "만1세 12월 관찰일지에 외투 정리를 쓸 때 교사의 도움과 아이의 행동을 어떻게 구분할까?",
+    "reason": "공개 홈 및 notice 글쓰기 접근 전 브라우저의 자동 승인 시간 초과. 홈 재시도도 시간 초과. 사이트 차단 여부와 로그인 상태 미확인.",
+    "verification": {
+      "public_list_checked": false,
+      "admin_list_checked": false,
+      "detail_verified": true,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "material_check": "26713771은 notice 1074에 사용됨. 23107944는 이미지 미리보기 확인 불가. 23111161 만1세 연간 관찰기록과 평가의 제목, 12월 일상생활과 학기별 총평 목차, 간식·놀이 장면 공개 본문 및 판매 표시 확인."
+    }
+  }
+}
