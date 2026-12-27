@@ -1,0 +1,74 @@
+{
+  "scheduled_for": "2026-12-27T20:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README, 12월 25일 오전부터 27일 오후까지의 8회 실행 기록과 12월 2일 애플 및 25일 두 블로그의 공개 원고를 대조. 이번 회차 기존 JSON 및 HTML 없음. 27일 앞선 두 회차는 모두 미제출이며 보충하지 않음.",
+  "candidate_source": "12월 25일 주간 수익순 목록과 13일 자료를 참고해 별도 주제를 공개 검색. 이 브라우저에서 파트너 화면과 두 후보의 제휴 링크는 올레포트 홈으로 이동. 공개 상세페이지 수집본으로 검토했으며 실판매 순위나 실시간 판매 상태는 미확인.",
+  "apple": {
+    "date": "2026-12-27",
+    "slot": "2000",
+    "kind": "optional",
+    "status": "skipped_optional",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "30030653",
+    "candidate_topic": "굴착기 시공계획서에서 공정표와 장비 투입표의 일정 변경을 어떻게 대조할까?",
+    "reason": "전용 연결이 없고 /wp-admin/이 로그인 화면으로 이동해 관리자 목록과 예약 글 대조 불가. 대체 자료의 현재 판매 여부 및 독립 수요도 확정하기 어려워 추가 발행 생략.",
+    "verification": {
+      "admin_list_checked": false,
+      "duplicate_check_complete": false,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "public_list_checked": true,
+      "public_check": "공개 홈 상단 /14315/ 및 /14314/ 확인. 굴착기 공개 검색 결과 없음.",
+      "material_check": "굴착기 시공계획서의 제목, 공정표 연계 장비 투입 계획 목차, 가상 현장 개요와 판매 표시를 약 두 달 전 수집본에서 확인. 안전·법령 내용은 검토 주제에서 제외."
+    },
+    "excluded_candidates": [
+      {
+        "pk": "22012718",
+        "reason": "수장공사 계획서의 공개 목차와 본문 확인 불가."
+      },
+      {
+        "pk": "22012706",
+        "reason": "동절기공사 계획서의 공개 목차와 본문 확인 불가."
+      },
+      {
+        "pk": "28552562",
+        "reason": "기업분석 미리보기의 수치 출처 불명확."
+      }
+    ]
+  },
+  "kakao": {
+    "date": "2026-12-27",
+    "slot": "2000",
+    "kind": "optional",
+    "status": "skipped_optional",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "16167242",
+    "candidate_topic": "단진자 실험 보고서에서 변인별 측정 결과와 고찰을 어떻게 나누어 쓸까?",
+    "reason": "이 브라우저에서 홈과 notice 글쓰기 화면 모두 서버 보안 정책에 따른 IP 차단(HTTP 403). 로그인 여부와 관리자 글 목록을 확인하지 못해 과거 글과의 중복을 배제할 수 없어 추가 발행 생략.",
+    "verification": {
+      "admin_list_checked": false,
+      "duplicate_check_complete": false,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "public_list_checked": false,
+      "public_list_partial": "공개 검색 수집본의 실험과제 상단은 12월 25일 보육 글. 최근 단위조작실험 글과는 다른 주제이나 전체 게시판 실시간 확인 불가.",
+      "material_check": "단진동 운동의 제목, 실험결과·결론·고찰을 구분한 목차, 단진자 주기와 비교 변인을 설명한 미리보기 및 판매 표시를 당일 수집본에서 확인."
+    },
+    "excluded_candidates": [
+      {
+        "pk": "11038513",
+        "reason": "폴리싱 실험의 공개 목차 확인 불가."
+      },
+      {
+        "pk": "11082343",
+        "reason": "판매 표시와 보관된 자료가 없다는 문구가 함께 있어 현재 판매 여부 불확실."
+      }
+    ]
+  }
+}
