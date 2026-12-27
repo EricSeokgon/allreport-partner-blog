@@ -1,0 +1,49 @@
+{
+  "scheduled_for": "2026-12-27T09:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README와 12월 25~26일 6회 실행 기록, 최근 원고 및 12월 2일 애플 원고 대조. 이번 회차 기존 JSON과 두 사이트 HTML 없음. 관리자 목록 확인 불가로 중복 여부 최종 미확인.",
+  "candidate_source": "12월 25일 주간 수익순 기록과 공개 검색 참고. 이 브라우저에서 파트너 화면과 두 제휴 링크는 올레포트 홈으로 이동. 일반 공개 상세페이지에서 자료 확인.",
+  "apple": {
+    "date": "2026-12-27",
+    "slot": "0900",
+    "kind": "base",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "26950636",
+    "candidate_topic": "특수교육실무사 면접에서 상황 대처 질문과 경험 질문에 어떻게 다르게 답할까?",
+    "reason": "공개 홈 상단 /14315/와 /14314/ 확인. 전용 연결이 없고 /wp-admin/에서 로그인이 필요해 관리자 글과 예약 목록 대조 및 발행 불가.",
+    "verification": {
+      "admin_list_checked": false,
+      "detail_verified": true,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "public_list_checked": true,
+      "material_check": "특수교육실무사 면접 자료의 제목, 상황 대처 및 개인 경험 등 목차, 역할과 업무 관련 미리보기, 판매 표시 확인. 기출 진위는 미확인."
+    }
+  },
+  "kakao": {
+    "date": "2026-12-27",
+    "slot": "0900",
+    "kind": "base",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "27039955",
+    "candidate_topic": "만 2세 놀이 관찰일지에 아이의 말과 놀이가 바뀐 순간을 어떻게 연결해 쓸까?",
+    "reason": "이 브라우저에서 홈과 notice 글쓰기 페이지 모두 서버 보안 정책에 따른 IP 차단(HTTP 403). 로그인 상태와 관리자 목록, 입력 폼 확인 불가.",
+    "verification": {
+      "admin_list_checked": false,
+      "detail_verified": true,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "public_list_checked": false,
+      "public_list_partial": "공개 검색으로 홈의 12월 25일 보육 관련 글을 확인했으나 실시간 전체 목록은 미확인.",
+      "material_check": "만2세 일상놀이 관찰일지의 제목, 학기별 일상생활·놀이활동 및 발달평가 목차, 3월과 4월 관찰 미리보기, 판매 표시 확인."
+    }
+  }
+}
