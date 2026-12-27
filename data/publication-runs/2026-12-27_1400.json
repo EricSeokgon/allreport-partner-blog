@@ -1,0 +1,62 @@
+{
+  "scheduled_for": "2026-12-27T14:00:00+09:00",
+  "timezone": "Asia/Seoul",
+  "repository_check": "README, 12월 25일 오전부터 27일 오전까지의 7회 실행 기록, 12월 2일 애플과 25일 두 블로그 원고 대조. 이번 회차 기존 JSON 및 HTML 없음. 관리자 목록 확인 불가로 중복 여부 최종 미확인.",
+  "candidate_source": "12월 25일 주간 수익순 목록, 12월 13일 기록 및 공개 검색. 이 브라우저에서 파트너 화면 및 두 후보의 제휴 링크는 올레포트 홈으로 이동. 공개 상세페이지의 검색 수집본을 대조함.",
+  "apple": {
+    "date": "2026-12-27",
+    "slot": "1400",
+    "kind": "base",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "60000830",
+    "candidate_topic": "회계관리 1급 복습, 12월 말 잔액과 12월 한 달의 실적은 어느 표에서 찾을까?",
+    "excluded_candidates": [
+      {
+        "pk": "60000090",
+        "reason": "공개 글 https://hadesyi.cafe24.com/14053/ 내 링크에서 같은 자료번호 확인."
+      },
+      {
+        "pk": "60000103",
+        "reason": "README의 기존 게시물 /14290/과 중복. 학습 효과 수치의 근거도 미확인."
+      },
+      {
+        "pk": "27238942",
+        "reason": "공개 목차 미확인."
+      }
+    ],
+    "reason": "전용 연결이 없고 /wp-admin/은 로그인 화면으로 이동. 관리자 글 및 예약 목록 대조와 공개 발행 불가.",
+    "verification": {
+      "admin_list_checked": false,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "public_list_checked": true,
+      "public_check": "홈 상단 /14315/ 및 /14314/ 확인. 회계관리 공개 검색에서 동일 제목 미발견.",
+      "material_check": "회계관리1급 필기 전 과목 요약노트 제목, 재무·세무회계 목차, 재무상태표와 손익계산서 미리보기, 판매 표시 확인."
+    }
+  },
+  "kakao": {
+    "date": "2026-12-27",
+    "slot": "1400",
+    "kind": "base",
+    "status": "not_published",
+    "submitted": false,
+    "title": null,
+    "url": null,
+    "pk": null,
+    "candidate_pk": "20071817",
+    "candidate_topic": "지역아동센터 실습종결평가서, 슈퍼비전 활용과 지도 자체 평가는 어떻게 나눠 쓸까?",
+    "reason": "이 브라우저에서 홈과 free 글쓰기 페이지 모두 서버의 IP 차단 안내(HTTP 403). 로그인 여부, 관리자 글 목록과 입력 폼 확인 불가.",
+    "verification": {
+      "admin_list_checked": false,
+      "partner_link_reached_detail": false,
+      "public_post_verified": false,
+      "public_list_checked": false,
+      "public_list_partial": "공개 검색에서 12월 25일 실습 서류 모음 확인. free 4397 보관본과 비교해 슈퍼비전 활용과 지도 자체의 평가로 주제를 구분.",
+      "material_check": "지역아동센터 실습종결평가서의 공개 상세 수집본에서 제목, 목차 VII의 두 하위 항목, 실습 역할·평가 미리보기 및 판매 표시 확인. 현시점 판매 상태는 실시간 미확인."
+    }
+  }
+}
